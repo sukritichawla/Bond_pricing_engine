@@ -1,0 +1,25 @@
+﻿[build-system]
+requires = ["setuptools==75.1.0", "wheel==0.44.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bond-pricing-engine"
+version = "0.1.0"
+description = "Deterministic High-Precision Bond Pricing & Elasticity Engine"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic==2.9.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.3.3",
+    "hypothesis==6.115.3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
