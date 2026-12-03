@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 import json
 import statistics
@@ -16,7 +16,7 @@ def load_term_sheets(input_path: Path) -> List[BondTermSheet]:
     if not input_path.exists():
         raise FileNotFoundError(f"Input file not found: {input_path}")
 
-    raw_text = input_path.read_text(encoding="utf-8")
+    raw_text = input_path.read_text(encoding="utf-8-sig")
     payload = json.loads(raw_text)
     if not isinstance(payload, list) or len(payload) == 0:
         raise ValueError("Input JSON must be a non-empty list of bond term sheets.")
