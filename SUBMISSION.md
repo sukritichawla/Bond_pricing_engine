@@ -4,7 +4,7 @@ Submission Header: Problem 1 - High-Precision Bond Pricing Engine
 Candidate Name: Sukriti Chawla
 Institution & Roll Identifier: VIT Chennai | B.Tech AI & ML / Data Science (2027)
 GitHub Repository Link: https://github.com/sukritichawla/Bond_pricing_engine
-Target Commit Hash: PENDING_FINAL_COMMIT
+Target Commit Hash: c12b2be32ed689daee4befd1b8d518e85e418f33
 
 ## 1. Problem Definition
 Deterministic bond valuation across term-sheet and market data plus price elasticity of demand without floating-point precision loss or lookup tables. Supports ACT/365F and 30/360 day counts, schedules with stub handling, clean/dirty price, accrued interest, implied YTM, and demand elasticity.
